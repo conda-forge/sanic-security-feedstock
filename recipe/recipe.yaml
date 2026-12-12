@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sanic-security
-  version: "1.18.0"
+  version: "1.18.1"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 0080f52f2bbca9ee6bd56118f97ef475e3c6dbe7005e34f66ed1360e693cff7a
+  sha256: 3e37514477ed939234ecb63b0c59b6180d370bb134d7255d2f08f40f4488fb7b
 
 build:
   number: 0
